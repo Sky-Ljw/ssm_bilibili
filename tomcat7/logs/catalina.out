@@ -1,0 +1,119 @@
+NOTE: Picked up JDK_JAVA_OPTIONS:  --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/workspace/tomcat7/lib/tomcat-coyote.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+Apr 21, 2026 2:04:44 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Server version name:   Apache Tomcat/7.0.109
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Server built:          Apr 22 2021 18:43:38 UTC
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Server version number: 7.0.109.0
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: OS Name:               Linux
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: OS Version:            6.18.5
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Architecture:          amd64
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Java Home:             /root/.local/share/mise/installs/java/25.0.2
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: JVM Version:           25.0.2+10-69
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: JVM Vendor:            Oracle Corporation
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: CATALINA_BASE:         /workspace/tomcat7
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: CATALINA_HOME:         /workspace/tomcat7
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Djava.util.logging.config.file=/workspace/tomcat7/conf/logging.properties
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Dignore.endorsed.dirs=
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Dcatalina.base=/workspace/tomcat7
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Dcatalina.home=/workspace/tomcat7
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.VersionLoggerListener log
+INFO: Command line argument: -Djava.io.tmpdir=/workspace/tomcat7/temp
+Apr 21, 2026 2:04:45 AM org.apache.catalina.core.AprLifecycleListener lifecycleEvent
+INFO: The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [/app/lib:/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib]
+Apr 21, 2026 2:04:45 AM org.apache.coyote.AbstractProtocol init
+INFO: Initializing ProtocolHandler ["http-bio-8080"]
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.Catalina load
+INFO: Initialization processed in 553 ms
+Apr 21, 2026 2:04:45 AM org.apache.catalina.core.StandardService startInternal
+INFO: Starting service [Catalina]
+Apr 21, 2026 2:04:45 AM org.apache.catalina.core.StandardEngine startInternal
+INFO: Starting Servlet Engine: Apache Tomcat/7.0.109
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deploying web application directory [/workspace/tomcat7/webapps/bilibili]
+Apr 21, 2026 2:04:45 AM org.apache.catalina.core.StandardContext startInternal
+SEVERE: One or more listeners failed to start. Full details will be found in the appropriate container log file
+Apr 21, 2026 2:04:45 AM org.apache.catalina.core.StandardContext startInternal
+SEVERE: Context [/bilibili] startup failed due to previous errors
+Apr 21, 2026 2:04:45 AM org.apache.catalina.loader.WebappClassLoaderBase clearReferencesObjectStreamClassCaches
+WARNING: Failed to clear soft references from ObjectStreamClass$Caches for web application [/bilibili]
+java.lang.ClassCastException: class java.io.ObjectStreamClass$Caches$1 cannot be cast to class java.util.Map (java.io.ObjectStreamClass$Caches$1 and java.util.Map are in module java.base of loader 'bootstrap')
+	at org.apache.catalina.loader.WebappClassLoaderBase.clearCache(WebappClassLoaderBase.java:3121)
+	at org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesObjectStreamClassCaches(WebappClassLoaderBase.java:3080)
+	at org.apache.catalina.loader.WebappClassLoaderBase.clearReferences(WebappClassLoaderBase.java:2289)
+	at org.apache.catalina.loader.WebappClassLoaderBase.stop(WebappClassLoaderBase.java:2182)
+	at org.apache.catalina.loader.WebappLoader.stopInternal(WebappLoader.java:690)
+	at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:257)
+	at org.apache.catalina.core.StandardContext.stopInternal(StandardContext.java:5910)
+	at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:257)
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:187)
+	at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:1007)
+	at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:983)
+	at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:639)
+	at org.apache.catalina.startup.HostConfig.deployDirectory(HostConfig.java:1297)
+	at org.apache.catalina.startup.HostConfig$DeployDirectory.run(HostConfig.java:2038)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deployment of web application directory [/workspace/tomcat7/webapps/bilibili] has finished in [334] ms
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deploying web application directory [/workspace/tomcat7/webapps/ROOT]
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deployment of web application directory [/workspace/tomcat7/webapps/ROOT] has finished in [46] ms
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deploying web application directory [/workspace/tomcat7/webapps/docs]
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deployment of web application directory [/workspace/tomcat7/webapps/docs] has finished in [32] ms
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deploying web application directory [/workspace/tomcat7/webapps/examples]
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deployment of web application directory [/workspace/tomcat7/webapps/examples] has finished in [184] ms
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deploying web application directory [/workspace/tomcat7/webapps/manager]
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deployment of web application directory [/workspace/tomcat7/webapps/manager] has finished in [37] ms
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deploying web application directory [/workspace/tomcat7/webapps/host-manager]
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.HostConfig deployDirectory
+INFO: Deployment of web application directory [/workspace/tomcat7/webapps/host-manager] has finished in [26] ms
+Apr 21, 2026 2:04:45 AM org.apache.coyote.AbstractProtocol start
+INFO: Starting ProtocolHandler ["http-bio-8080"]
+Apr 21, 2026 2:04:45 AM org.apache.catalina.startup.Catalina start
+INFO: Server startup in 712 ms
